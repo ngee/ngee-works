@@ -35,6 +35,9 @@ enum Catalog {
                 symbol: "play.fill", color: Color(red: 0.86, green: 0.27, blue: 0.55),
                 bundleID: "com.slubach.yplayrslu", repo: "yPlayr",
                 apiKey: "Needs an API key: YouTube Data API"),
+        Product(first: "Flow", second: "quill", about: "Process diagrams that look good on screen and in slides",
+                symbol: "point.3.connected.trianglepath.dotted", color: Color(red: 0.18, green: 0.37, blue: 0.82),
+                bundleID: "com.flowquill.app", repo: "flowquill"),
     ]
 
     static func matching(_ query: String) -> [Product] {

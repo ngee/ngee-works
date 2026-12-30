@@ -25,6 +25,7 @@ subscription, an upsell or a "Pro" button staring at you.
 | [Gantty](https://github.com/ngee/Gantty) | Quick, offline roadmaps for presentations | Not needed |
 | [NoTypo](https://github.com/ngee/NoTypo) | Spelling, grammar and translation in German, English and French | Groq (free tier) or Claude (paid) |
 | [yPlayr](https://github.com/ngee/yPlayr) | A small YouTube music player | YouTube Data API |
+| [Flowquill](https://github.com/ngee/flowquill) | Process diagrams that look good on screen and in slides, without BPMN rules | Not needed |
 
 Some of these repositories are private, so their links only work when you have access.
 
@@ -75,7 +76,7 @@ Apple Development certificate if you have one.
 Add an entry to `Catalog.all` in `Sources/Catalog.swift`, and update the list in
 `Tests/WorksTests/CatalogTests.swift`.
 
-The five app icons are drawn by `Icon/make_app_icons.swift`.
+The app icons are drawn by `Icon/make_app_icons.swift`.
 
 ## Licence
 
@@ -127,6 +128,16 @@ Enjoy, and have fun!
   /\_/\      ♪  ♫
  ( o.o )  ♪
   > ^ <   ♫  yPlayr
+```
+
+Enjoy, and may your processes always flow!
+
+```
+  ┌────────┐     ┌────────┐
+  │  Idea  │────▶│  Plan  │
+  └────────┘     └───┬────┘
+                     ▼
+                 Flowquill
 ```
 
 Built in a day. Priced at nothing. ✊
