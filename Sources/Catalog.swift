@@ -38,7 +38,7 @@ enum Catalog {
         Product(first: "Flow", second: "quill", about: "Process diagrams that look good on screen and in slides",
                 symbol: "point.3.connected.trianglepath.dotted", color: Color(red: 0.18, green: 0.37, blue: 0.82),
                 bundleID: "com.flowquill.app", repo: "flowquill"),
-        Product(first: "Info", second: "radio", about: "A small menu bar player for the rbb Inforadio live stream",
+        Product(first: "Info", second: "radio", about: "A small menu bar player for the rbb Inforadio or Inforadio FR live stream",
                 symbol: "radio", color: Color(red: 0.90, green: 0.36, blue: 0.10),
                 bundleID: "local.inforadio.player", repo: "inforadio"),
     ]

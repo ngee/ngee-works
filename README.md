@@ -26,7 +26,7 @@ subscription, an upsell or a "Pro" button staring at you.
 | [NoTypo](https://github.com/ngee/NoTypo) | Spelling, grammar and translation in German, English and French | Groq (free tier) or Claude (paid) |
 | [yPlayr](https://github.com/ngee/yPlayr) | A small YouTube music player | YouTube Data API |
 | [Flowquill](https://github.com/ngee/flowquill) | Process diagrams that look good on screen and in slides, without BPMN rules | Not needed |
-| [Inforadio](https://github.com/ngee/inforadio) | A small menu bar player for the rbb Inforadio live stream | Not needed |
+| [Inforadio](https://github.com/ngee/inforadio) | A small menu bar player for the rbb Inforadio or Inforadio FR live stream | Not needed |
 
 ## Install
 
