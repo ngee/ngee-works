@@ -2,7 +2,7 @@ import XCTest
 @testable import Works
 
 final class CatalogTests: XCTestCase {
-    func testAllFiveApps() {
+    func testAllSixApps() {
         XCTAssertEqual(Catalog.all.map(\.name), ["SnapMark", "CrapNuke", "Gantty", "NoTypo", "yPlayr", "Flowquill"])
     }
 

@@ -27,8 +27,6 @@ subscription, an upsell or a "Pro" button staring at you.
 | [yPlayr](https://github.com/ngee/yPlayr) | A small YouTube music player | YouTube Data API |
 | [Flowquill](https://github.com/ngee/flowquill) | Process diagrams that look good on screen and in slides, without BPMN rules | Not needed |
 
-Some of these repositories are private, so their links only work when you have access.
-
 ## Install
 
 Needs macOS 15 (Sequoia) or later.
