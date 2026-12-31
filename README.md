@@ -14,7 +14,7 @@ subscription, an upsell or a "Pro" button staring at you.
 
 **Apps ~~power~~ to the people.** Take them, use them, have fun.
 
-![ngee Works showing five apps and one available update](docs/ngee-works.png)
+![ngee Works showing its six apps](docs/ngee-works.png)
 
 ## The apps
 
