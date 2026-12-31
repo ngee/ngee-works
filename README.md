@@ -16,6 +16,10 @@ subscription, an upsell or a "Pro" button staring at you.
 
 ![ngee Works showing its apps](docs/ngee-works.png)
 
+Inforadio, once installed, with its menu bar description:
+
+<img src="docs/inforadio-card.png" alt="The Inforadio card in ngee Works, showing version 0.1" width="420" />
+
 ## The apps
 
 | App | What it does | API key |
