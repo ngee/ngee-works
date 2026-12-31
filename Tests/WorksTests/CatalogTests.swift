@@ -2,14 +2,14 @@ import XCTest
 @testable import Works
 
 final class CatalogTests: XCTestCase {
-    func testAllSixApps() {
-        XCTAssertEqual(Catalog.all.map(\.name), ["SnapMark", "CrapNuke", "Gantty", "NoTypo", "yPlayr", "Flowquill"])
+    func testAllSevenApps() {
+        XCTAssertEqual(Catalog.all.map(\.name), ["SnapMark", "CrapNuke", "Gantty", "NoTypo", "yPlayr", "Flowquill", "Inforadio"])
     }
 
     func testSearch() {
         XCTAssertEqual(Catalog.matching("snap").map(\.name), ["SnapMark"])
         XCTAssertEqual(Catalog.matching("roadmap").map(\.name), ["Gantty"])
-        XCTAssertEqual(Catalog.matching("  ").count, 6)
+        XCTAssertEqual(Catalog.matching("  ").count, 7)
         XCTAssertTrue(Catalog.matching("zzz").isEmpty)
     }
 
